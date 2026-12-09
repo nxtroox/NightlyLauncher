@@ -20,8 +20,9 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  DOTNET_CLI_TELEMETRY_OPTOUT: true
-  DOTNET_NOLOGO: true
+  AVALONIA_TELEMETRY_OPTOUT: 1
+  DOTNET_CLI_TELEMETRY_OPTOUT: 1
+  DOTNET_NOLOGO: 1
 
 jobs:
   build:
@@ -33,10 +34,6 @@ jobs:
             runtime: win-x64
           - os: windows-11-arm
             runtime: win-arm64
-          - os: ubuntu-latest
-            runtime: linux-x64
-          - os: ubuntu-26.04-arm
-            runtime: linux-arm64
           - os: macos-26-intel
             runtime: osx-x64
           - os: macos-latest
